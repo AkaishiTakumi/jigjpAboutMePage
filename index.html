@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>自己紹介ページ</title>
+  </head>
+  <body>
+    <!-- カスタムカーソル -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- ヘッダーのHTML -->
+    <!-- ===== ヒーロー（画面いっぱい） ===== -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <h1 class="hero-name">撰 咲汰</h1>
+        <p class="hero-tagline">Web開発を始めて少し経った高専生です!!</p>
+        <div class="hero-clock" id="clock">00:00:00</div>
+        <div class="hero-visits" id="visitCount"></div>
+      </div>
+      <div class="hero-scroll-hint">scroll ↓</div>
+    </section>
+
+    <div class="container">
+      <div class="card">
+        <div class="profile">
+          <img
+            src="https://pbs.twimg.com/profile_images/1774832976620335104/OuoQ5Kae_400x400.jpg"
+            alt="プロフィール写真"
+            class="profile-img"
+          />
+          <!-- プロフィールのHTML -->
+          <div class="profile-text">
+            <p>こんにちは! 撰 咲汰です。</p>
+            <p>
+              北辰寮(津山高専寮)に住んでいて、プログラミングが好きです。TypeScriptを使ったWebアプリを開発しています。<br />
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>好きなもの</h2>
+        <!-- リストのHTML -->
+        <ul>
+          <li>プログラミング</li>
+          <li>パズルゲーム</li>
+          <li>Minecraft</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>リンク</h2>
+        <div class="links">
+          <a target="_blank" href="https://jig.jp" class="link">jig.jp</a>
+          <!-- リンクのHTML -->
+          <a target="_blank" href="https://www.tsuyama-ct.ac.jp" class="link"
+            >津山高専</a
+          >
+          <a
+            target="_blank"
+            href="https://jigintern.github.io/study_session_materials/web-intro-2026/slide.html"
+            class="link"
+            >今回の資料</a
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

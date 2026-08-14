@@ -1,0 +1,63 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "autoupdate": true,
+  "autosave": false,
+  "autotest": false,
+  "delay": 1500,
+  "formatOnsave": true,
+  "view": "split",
+  "mode": "full",
+  "theme": "dark",
+  "layout": "responsive",
+  "appLanguage": "ja",
+  "recoverUnsaved": true,
+  "showSpacing": false,
+  "welcome": true,
+  "readonly": false,
+  "allowLangChange": true,
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!doctype html>\n<html lang=\"ja\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"stylesheet\" href=\"styles.css\" />\n    <title>自己紹介ページ</title>\n  </head>\n  <body>\n    <!-- カスタムカーソル -->\n    <div class=\"custom-cursor\" id=\"customCursor\"></div>\n\n    <!-- ヘッダーのHTML -->\n    <!-- ===== ヒーロー（画面いっぱい） ===== -->\n    <section class=\"hero\">\n      <div class=\"hero-bg\"></div>\n      <div class=\"hero-content\">\n        <h1 class=\"hero-name\">撰 咲汰</h1>\n        <p class=\"hero-tagline\">Web開発を始めて少し経った高専生です!!</p>\n        <div class=\"hero-clock\" id=\"clock\">00:00:00</div>\n        <div class=\"hero-visits\" id=\"visitCount\"></div>\n      </div>\n      <div class=\"hero-scroll-hint\">scroll ↓</div>\n    </section>\n\n    <div class=\"container\">\n      <div class=\"card\">\n        <div class=\"profile\">\n          <img\n            src=\"https://pbs.twimg.com/profile_images/1774832976620335104/OuoQ5Kae_400x400.jpg\"\n            alt=\"プロフィール写真\"\n            class=\"profile-img\"\n          />\n          <!-- プロフィールのHTML -->\n          <div class=\"profile-text\">\n            <p>こんにちは! 撰 咲汰です。</p>\n            <p>\n              北辰寮(津山高専寮)に住んでいて、プログラミングが好きです。TypeScriptを使ったWebアプリを開発しています。<br />\n            </p>\n          </div>\n        </div>\n      </div>\n\n      <div class=\"card\">\n        <h2>好きなもの</h2>\n        <!-- リストのHTML -->\n        <ul>\n          <li>プログラミング</li>\n          <li>パズルゲーム</li>\n          <li>Minecraft</li>\n        </ul>\n      </div>\n\n      <div class=\"card\">\n        <h2>リンク</h2>\n        <div class=\"links\">\n          <a target=\"_blank\" href=\"https://jig.jp\" class=\"link\">jig.jp</a>\n          <!-- リンクのHTML -->\n          <a target=\"_blank\" href=\"https://www.tsuyama-ct.ac.jp\" class=\"link\"\n            >津山高専</a\n          >\n          <a\n            target=\"_blank\"\n            href=\"https://jigintern.github.io/study_session_materials/web-intro-2026/slide.html\"\n            class=\"link\"\n            >今回の資料</a\n          >\n        </div>\n      </div>\n    </div>\n  </body>\n</html>\n"
+  },
+  "style": {
+    "language": "css",
+    "content": "body {\n  margin: 0;\n  padding: 0;\n}\n\n/* ヘッダーのCSS */\n.header {\n  background-color: blue; /* 背景色（ピンク） */\n  text-align: center; /* 文字を中央揃え */\n  padding: 40px 20px; /* 内側の余白（上下40px、左右20px） */\n  border-radius: 0 0 20px 20px; /* 角を丸くする（左上・右上・右下・左下） */\n}\n\n/* ヘッダーの文字のCSS */\n.header h1 {\n  margin: 0;\n  color: lightyellow;\n}\n\n.header p {\n  margin: 0 20px; /* 上 / 右 / 下 / 左 */\n  color: lightyellow;\n}\n\n/* カードのCSS */\n.card {\n  margin: 10px;\n  background-color: orange; /* 白い背景 */\n  border-radius: 0 30px 30px 0; /* 角を丸く */\n  padding: 24px; /* 内側の余白 */\n  margin-top: 20px; /* カード同士の間隔 */\n  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4); /* 影 */\n}\n\n/* 横並びにする: Flexbox */\n.profile {\n  display: flex; /* 子要素を横に並べる */\n  align-items: center; /* 縦方向を真ん中に */\n  gap: 20px; /* 要素同士の間隔 */\n}\n\n/* 写真を丸くする */\n.profile-img {\n  width: 100px;\n  height: 100px;\n  border-radius: 50px 20px 50px 20px; /* 50%で正円 */\n  object-fit: cover; /* 枠に合わせてトリミング */\n  border: 8px solid pink; /* ピンクの枠線 */\n}\n\n/* テキストのCSS */\n.profile-text p {\n  margin: 4px 0;\n  font-size: 15px;\n  line-height: 1.6;\n}\n\n/* カード全体の幅を制限する */\n.container {\n  max-width: 1200px; /* 横幅を制限 */\n  margin: 0 auto; /* 中央寄せ */\n  padding: 20px; /* 内側の余白 */\n}\n\n/* 見出しのCSS */\n.card h2 {\n  font-size: 20px;\n  margin: 0 0 12px;\n  color: blue;\n}\n\n/*  リンクのCSS */\n\n.links {\n  display: flex; /* 横に並べる */\n  gap: 10px;\n  margin-top: 8px;\n}\n\n.link {\n  display: inline-block; /* inline-block */\n  padding: 10px 20px;\n  background-color: lightyellow;\n  color: lime;\n  text-decoration: none; /* リンクの下線を消す */\n  border-radius: 25px;\n  font-size: 14px;\n  font-weight: bold;\n}\n\n/* ホバー効果をつける */\n.link:hover {\n  background-color: yellow;\n}\n\n/* 応用D: 時刻 */\n.hero-clock {\n  font-size: 14px;\n  color: rgba(255, 255, 255, 0.4);\n  margin-top: 20px;\n  font-variant-numeric: tabular-nums;\n  letter-spacing: 0.1em;\n}\n\n/* ===== ヒーローセクション（画面いっぱい） ===== */\n.hero {\n  position: relative;\n  width: 100%;\n  height: 100vh;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  overflow: hidden;\n}\n.hero-bg {\n  position: absolute;\n  inset: 0;\n  background:\n    linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%),\n    url(\"https://plus.unsplash.com/premium_photo-1666666222364-7479e7347833?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D\")\n      center/cover no-repeat;\n  z-index: 0;\n  transform: scale(1.05);\n}\n.hero-content {\n  position: relative;\n  z-index: 1;\n  padding: 0 24px;\n}\n.hero-name {\n  font-size: clamp(48px, 10vw, 96px);\n  font-weight: 800;\n  letter-spacing: -0.03em;\n  line-height: 1.05;\n  background: linear-gradient(135deg, #fff 0%, rgba(255, 255, 255, 0.6) 100%);\n  -webkit-background-clip: text;\n  -webkit-text-fill-color: transparent;\n  background-clip: text;\n}\n.hero-tagline {\n  font-size: clamp(16px, 3vw, 22px);\n  font-weight: 400;\n  color: rgba(255, 255, 255, 0.7);\n  margin-top: 16px;\n}\n\n/* ===== セクション共通 ===== */\n.section {\n  max-width: 720px;\n  margin: 0 auto 50px+;\n  padding: 80px 24px;\n}\n.section-label {\n  font-size: 11px;\n  font-weight: 600;\n  text-transform: uppercase;\n  letter-spacing: 0.2em;\n  color: #8b5cf6;\n  margin-bottom: 12px;\n}\n.section-title {\n  font-size: 28px;\n  font-weight: 700;\n  letter-spacing: -0.02em;\n  margin-bottom: 32px;\n}\n\n/* ===== カスタムカーソル ===== */\n.custom-cursor {\n  position: fixed;\n  width: 16px;\n  height: 16px;\n  border-radius: 50%;\n  background: linear-gradient(135deg, #3e8aee, #a1eb2a);\n  pointer-events: none;\n  z-index: 9999;\n  transform: translate(-50%, -50%);\n  mix-blend-mode: screen;\n  opacity: 0.9;\n}\n.cursor-particle {\n  position: fixed;\n  width: 5px;\n  height: 5px;\n  border-radius: 50%;\n  background: #28e70f;\n  pointer-events: none;\n  z-index: 9998;\n  animation: particle-fade 10s ease-out forwards;\n}\n@keyframes particle-fade {\n  0% {\n    opacity: 0.5;\n    transform: translate(-50%, -50%) scale(1);\n  }\n  100% {\n    opacity: 0;\n    transform: translate(-50%, -50%) scale(0);\n  }\n}\n"
+  },
+  "script": {
+    "language": "javascript",
+    "content": "const cursor = document.getElementById(\"customCursor\");\r\nlet pc = 0;\r\ndocument.addEventListener(\"mousemove\", function (e) {\r\n  cursor.style.left = e.clientX + \"px\";\r\n  cursor.style.top = e.clientY + \"px\";\r\n  pc++;\r\n  if (pc % 2 !== 0) return;\r\n  const p = document.createElement(\"div\");\r\n  p.className = \"cursor-particle\";\r\n  p.style.left = e.clientX + \"px\";\r\n  p.style.top = e.clientY + \"px\";\r\n  document.body.appendChild(p);\r\n  setTimeout(function () {\r\n    p.remove();\r\n  }, 500);\r\n});\r\n\r\n// ===== 応用D: 現在時刻 =====\r\nfunction updateClock() {\r\n  const now = new Date();\r\n  const h = String(now.getHours()).padStart(2, \"0\");\r\n  const m = String(now.getMinutes()).padStart(2, \"0\");\r\n  const s = String(now.getSeconds()).padStart(2, \"0\");\r\n  document.getElementById(\"clock\").textContent = h + \":\" + m + \":\" + s;\r\n}\r\nupdateClock();\r\nsetInterval(updateClock, 1000);\r\n"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "tools": {
+    "enabled": "all",
+    "active": "console",
+    "status": "closed"
+  },
+  "zoom": 1,
+  "processors": [],
+  "customSettings": {},
+  "useTabs": false,
+  "tabSize": 2,
+  "lineNumbers": true,
+  "wordWrap": false,
+  "closeBrackets": true,
+  "foldRegions": false,
+  "semicolons": true,
+  "singleQuote": false,
+  "trailingComma": true,
+  "emmet": true,
+  "version": "48"
+}

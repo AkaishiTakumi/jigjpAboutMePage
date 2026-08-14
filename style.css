@@ -1,0 +1,202 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* ヘッダーのCSS */
+.header {
+  background-color: blue; /* 背景色（ピンク） */
+  text-align: center; /* 文字を中央揃え */
+  padding: 40px 20px; /* 内側の余白（上下40px、左右20px） */
+  border-radius: 0 0 20px 20px; /* 角を丸くする（左上・右上・右下・左下） */
+}
+
+/* ヘッダーの文字のCSS */
+.header h1 {
+  margin: 0;
+  color: lightyellow;
+}
+
+.header p {
+  margin: 0 20px; /* 上 / 右 / 下 / 左 */
+  color: lightyellow;
+}
+
+/* カードのCSS */
+.card {
+  margin: 10px;
+  background-color: orange; /* 白い背景 */
+  border-radius: 0 30px 30px 0; /* 角を丸く */
+  padding: 24px; /* 内側の余白 */
+  margin-top: 20px; /* カード同士の間隔 */
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4); /* 影 */
+}
+
+/* 横並びにする: Flexbox */
+.profile {
+  display: flex; /* 子要素を横に並べる */
+  align-items: center; /* 縦方向を真ん中に */
+  gap: 20px; /* 要素同士の間隔 */
+}
+
+/* 写真を丸くする */
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px 20px 50px 20px; /* 50%で正円 */
+  object-fit: cover; /* 枠に合わせてトリミング */
+  border: 8px solid pink; /* ピンクの枠線 */
+}
+
+/* テキストのCSS */
+.profile-text p {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* カード全体の幅を制限する */
+.container {
+  max-width: 1200px; /* 横幅を制限 */
+  margin: 0 auto; /* 中央寄せ */
+  padding: 20px; /* 内側の余白 */
+}
+
+/* 見出しのCSS */
+.card h2 {
+  font-size: 20px;
+  margin: 0 0 12px;
+  color: blue;
+}
+
+/*  リンクのCSS */
+
+.links {
+  display: flex; /* 横に並べる */
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.link {
+  display: inline-block; /* inline-block */
+  padding: 10px 20px;
+  background-color: lightyellow;
+  color: lime;
+  text-decoration: none; /* リンクの下線を消す */
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ホバー効果をつける */
+.link:hover {
+  background-color: yellow;
+}
+
+/* 応用D: 時刻 */
+.hero-clock {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 20px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.1em;
+}
+
+/* ===== ヒーローセクション（画面いっぱい） ===== */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%),
+    url("https://plus.unsplash.com/premium_photo-1666666222364-7479e7347833?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D")
+      center/cover no-repeat;
+  z-index: 0;
+  transform: scale(1.05);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 0 24px;
+}
+.hero-name {
+  font-size: clamp(48px, 10vw, 96px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  background: linear-gradient(135deg, #fff 0%, rgba(255, 255, 255, 0.6) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-tagline {
+  font-size: clamp(16px, 3vw, 22px);
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 16px;
+}
+
+/* ===== セクション共通 ===== */
+.section {
+  max-width: 720px;
+  margin: 0 auto 50px+;
+  padding: 80px 24px;
+}
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #8b5cf6;
+  margin-bottom: 12px;
+}
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 32px;
+}
+
+/* ===== カスタムカーソル ===== */
+.custom-cursor {
+  position: fixed;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3e8aee, #a1eb2a);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: screen;
+  opacity: 0.9;
+}
+.cursor-particle {
+  position: fixed;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #28e70f;
+  pointer-events: none;
+  z-index: 9998;
+  animation: particle-fade 10s ease-out forwards;
+}
+@keyframes particle-fade {
+  0% {
+    opacity: 0.5;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0);
+  }
+}
